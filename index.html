@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DP Travel Agency</title>
+
+  <!-- favicon -->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <!-- custom css -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body id="top">
+
+  <!-- HEADER -->
+  <header class="header" data-header>
+    <div class="overlay" data-overlay></div>
+
+    <div class="header-top">
+      <div class="container">
+
+        <a href="tel:+919876543210" class="helpline-box">
+          <div class="icon-box">
+            <ion-icon name="call-outline"></ion-icon>
+          </div>
+          <div class="wrapper">
+            <p class="helpline-title">For Further Inquiries :</p>
+            <p class="helpline-number">+91 9876543210</p>
+          </div>
+        </a>
+
+        <a href="#" class="logo">
+          <img src="./assets/images/logo.png" alt="DP Travel logo">
+        </a>
+
+        <div class="header-btn-group">
+          <button class="search-btn" aria-label="Search">
+            <ion-icon name="search"></ion-icon>
+          </button>
+          <button class="nav-open-btn" aria-label="Open Menu" data-nav-open-btn>
+            <ion-icon name="menu-outline"></ion-icon>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-bottom">
+      <div class="container">
+
+        <ul class="social-list">
+          <li>
+            <a href="www.linkedin.com/in/deepika-g1025" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:deepika.g1025@gmail.com" class="social-link">
+              <ion-icon name="mail"></ion-icon>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/deepika-g25" class="social-link">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+        </ul>
+
+        <nav class="navbar" data-navbar>
+          <div class="navbar-top">
+            <a href="#" class="logo">
+              <img src="./assets/images/logo-blue.png" alt="DP Travel logo">
+            </a>
+            <button class="nav-close-btn" aria-label="Close Menu" data-nav-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+          </div>
+
+          <ul class="navbar-list">
+            <li><a href="#home" class="navbar-link" data-nav-link>Home</a></li>
+            <li><a href="about.html" class="navbar-link" data-nav-link>About Us</a></li>
+            <li><a href="#destination" class="navbar-link" data-nav-link>Destination</a></li>
+            <li><a href="#package" class="navbar-link" data-nav-link>Packages</a></li>
+            <li><a href="#gallery" class="navbar-link" data-nav-link>Gallery</a></li>
+            <li><a href="#contact" class="navbar-link" data-nav-link>Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <button class="btn btn-primary">Book Now</button>
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+    <article>
+
+      <!-- HERO -->
+      <section class="hero" id="home">
+        <div class="container">
+          <h2 class="h1 hero-title">Journey to explore <b>INDIA</b></h2>
+          <p class="hero-text">
+            Plan your perfect trip with our travel booking platform. From flights and hotels to curated vacation
+            packages, we provide AI-powered recommendations and exclusive deals. Whether you seek adventure, relaxation,
+            or cultural exploration, we connect you with the best travel experiences.
+          </p>
+          <div class="btn-group">
+            <a href="about.html" class="btn btn-primary">Learn more</a>
+            <button class="btn btn-secondary">Book now</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TOUR SEARCH -->
+      <section class="tour-search">
+        <div class="container">
+          <form action="" class="tour-search-form">
+            <div class="input-wrapper">
+              <label for="destination" class="input-label">Search Destination*</label>
+              <input type="text" name="destination" id="destination" required placeholder="Enter Destination"
+                class="input-field">
+            </div>
+            <div class="input-wrapper">
+              <label for="people" class="input-label">Pax Number*</label>
+              <input type="number" name="people" id="people" required placeholder="No. of People" class="input-field">
+            </div>
+            <div class="input-wrapper">
+              <label for="checkin" class="input-label">Check-in Date*</label>
+              <input type="date" name="checkin" id="checkin" required class="input-field">
+            </div>
+            <div class="input-wrapper">
+              <label for="checkout" class="input-label">Checkout Date*</label>
+              <input type="date" name="checkout" id="checkout" required class="input-field">
+            </div>
+            <button type="submit" class="btn btn-secondary">Inquire now</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- POPULAR DESTINATIONS -->
+      <section class="popular" id="destination">
+        <div class="container">
+          <p class="section-subtitle">Uncover Places</p>
+          <h2 class="h2 section-title">Popular Destinations</h2>
+          <p class="section-text">
+            Discover India’s iconic landmarks and breathtaking attractions loved by millions of travelers every year.
+          </p>
+
+          <ul class="popular-list">
+            <li>
+              <div class="popular-card">
+                <figure class="card-img">
+                  <img src="./assets/images/popular-1.jpeg" alt="Srirangam Temple, Tamil Nadu" loading="lazy">
+                </figure>
+                <div class="card-content">
+                  <div class="card-rating">
+                    <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                  </div>
+                  <p class="card-subtitle"><a href="#">Tamil Nadu</a></p>
+                  <h3 class="h3 card-title"><a href="#">Srirangam Temple</a></h3>
+                  <p class="card-text">A sacred Hindu temple dedicated to Lord Ranganatha, admired for its Dravidian
+                    architecture.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="popular-card">
+                <figure class="card-img">
+                  <img src="./assets/images/popular-2.jpeg" alt="Taj Mahal, Agra" loading="lazy">
+                </figure>
+                <div class="card-content">
+                  <div class="card-rating">
+                    <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                  </div>
+                  <p class="card-subtitle"><a href="#">Agra</a></p>
+                  <h3 class="h3 card-title"><a href="#">Taj Mahal</a></h3>
+                  <p class="card-text">One of the Seven Wonders of the World, built by Emperor Shah Jahan in memory of
+                    Mumtaz Mahal.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="popular-card">
+                <figure class="card-img">
+                  <img src="./assets/images/popular-3.jpeg" alt="Gateway of India, Mumbai" loading="lazy">
+                </figure>
+                <div class="card-content">
+                  <div class="card-rating">
+                    <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                  </div>
+                  <p class="card-subtitle"><a href="#">Mumbai</a></p>
+                  <h3 class="h3 card-title"><a href="#">Gateway of India</a></h3>
+                  <p class="card-text">A historic arch overlooking the Arabian Sea, a symbol of Mumbai’s vibrant
+                    culture.</p>
+                </div>
+              </div>
+            </li>
+          </ul>
+
+          <button class="btn btn-primary">More Destinations</button>
+        </div>
+      </section>
+
+      <!-- PACKAGES -->
+      <section class="package" id="package">
+        <div class="container">
+          <p class="section-subtitle">Popular Packages</p>
+          <h2 class="h2 section-title">Checkout Our Packages</h2>
+          <p class="section-text">
+            Choose from our curated travel packages tailored for relaxation, culture, and adventure.
+          </p>
+
+          <ul class="package-list">
+            <li>
+              <div class="package-card">
+                <figure class="card-banner">
+                  <img src="./assets/images/packege-1.jpg" alt="Beach Holiday" loading="lazy">
+                </figure>
+                <div class="card-content">
+                  <h3 class="h3 card-title">Luxury Beach Holiday</h3>
+                  <p class="card-text">Relax on pristine beaches, enjoy crystal waters, and stay at world-class resorts
+                    in the Maldives.</p>
+                  <ul class="card-meta-list">
+                    <li class="card-meta-item"><div class="meta-box"><ion-icon name="time"></ion-icon><p class="text">7D/6N</p></div></li>
+                    <li class="card-meta-item"><div class="meta-box"><ion-icon name="people"></ion-icon><p class="text">pax: 10</p></div></li>
+                    <li class="card-meta-item"><div class="meta-box"><ion-icon name="location"></ion-icon><p class="text">Maldives</p></div></li>
+                  </ul>
+                </div>
+                <div class="card-price">
+                  <div class="wrapper">
+                    <p class="reviews">(25 reviews)</p>
+                    <div class="card-rating">
+                      <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    </div>
+                  </div>
+                  <p class="price">$750 <span>/ per person</span></p>
+                  <button class="btn btn-secondary">Book Now</button>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="package-card">
+                <figure class="card-banner">
+                  <img src="./assets/images/packege-2.jpg" alt="River Adventure" loading="lazy">
+                </figure>
+                <div class="card-content">
+                  <h3 class="h3 card-title">River Rafting Adventure</h3>
+                  <p class="card-text">Thrill seekers can experience white-water rafting on the Oxolotan River with
+                    professional guides.</p>
+                  <ul class="card-meta-list">
+                    <li class="card-meta-item"><div class="meta-box"><ion-icon name="time"></ion-icon><p class="text">5D/4N</p></div></li>
+                    <li class="card-meta-item"><div class="meta-box"><ion-icon name="people"></ion-icon><p class="text">pax: 8</p></div></li>
+                    <li class="card-meta-item"><div class="meta-box"><ion-icon name="location"></ion-icon><p class="text">Mexico</p></div></li>
+                  </ul>
+                </div>
+                <div class="card-price">
+                  <div class="wrapper">
+                    <p class="reviews">(20 reviews)</p>
+                    <div class="card-rating">
+                      <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    </div>
+                  </div>
+                  <p class="price">$520 <span>/ per person</span></p>
+                  <button class="btn btn-secondary">Book Now</button>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="package-card">
+                <figure class="card-banner">
+                  <img src="./assets/images/packege-3.jpg" alt="Santorini Island" loading="lazy">
+                </figure>
+                <div class="card-content">
+                  <h3 class="h3 card-title">Santorini Weekend Getaway</h3>
+                  <p class="card-text">Experience Greek island charm with cliffside sunsets, blue-domed churches, and
+                    seaside dining.</p>
+                  <ul class="card-meta-list">
+                    <li class="card-meta-item"><div class="meta-box"><ion-icon name="time"></ion-icon><p class="text">4D/3N</p></div></li>
+                    <li class="card-meta-item"><div class="meta-box"><ion-icon name="people"></ion-icon><p class="text">pax: 6</p></div></li>
+                    <li class="card-meta-item"><div class="meta-box"><ion-icon name="location"></ion-icon><p class="text">Santorini, Greece</p></div></li>
+                  </ul>
+                </div>
+                <div class="card-price">
+                  <div class="wrapper">
+                    <p class="reviews">(40 reviews)</p>
+                    <div class="card-rating">
+                      <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                      <ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    </div>
+                  </div>
+                  <p class="price">$660 <span>/ per person</span></p>
+                  <button class="btn btn-secondary">Book Now</button>
+                </div>
+              </div>
+            </li>
+          </ul>
+
+          <button class="btn btn-primary">View All Packages</button>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section class="gallery" id="gallery">
+        <div class="container">
+          <p class="section-subtitle">Photo Gallery</p>
+          <h2 class="h2 section-title">Traveler’s Memories</h2>
+          <p class="section-text">
+            A glimpse into unforgettable journeys shared by our happy travelers.
+          </p>
+
+          <ul class="gallery-list">
+            <li class="gallery-item"><figure class="gallery-image"><img src="./assets/images/gallery-1.jpg" alt="Traveler photo"></figure></li>
+            <li class="gallery-item"><figure class="gallery-image"><img src="./assets/images/gallery-2.jpg" alt="Traveler photo"></figure></li>
+            <li class="gallery-item"><figure class="gallery-image"><img src="./assets/images/gallery-3.jpg" alt="Traveler photo"></figure></li>
+            <li class="gallery-item"><figure class="gallery-image"><img src="./assets/images/gallery-4.jpg" alt="Traveler photo"></figure></li>
+            <li class="gallery-item"><figure class="gallery-image"><img src="./assets/images/gallery-5.jpg" alt="Traveler photo"></figure></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta" id="contact">
+        <div class="container">
+          <div class="cta-content">
+            <p class="section-subtitle">Call To Action</p>
+            <h2 class="h2 section-title">Ready For Unforgettable Travel? Contact Us Today!</h2>
+            <p class="section-text">
+              Have questions or need assistance? We’re here to help with personalized travel recommendations, booking
+              support, and expert advice to make your journey stress-free.
+            </p>
+          </div>
+          <button class="btn btn-secondary">Contact Us !</button>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.png" alt="DP Travel logo">
+          </a>
+          <p class="footer-text">
+            Plan your next adventure with ease. From exotic getaways to weekend escapes, our platform provides trusted
+            options, exclusive deals, and 24/7 support to make your journey unforgettable.
+          </p>
+        </div>
+
+        <div class="footer-contact">
+          <h4 class="contact-title">Contact Us</h4>
+          <p class="contact-text">Feel free to reach us anytime!</p>
+          <ul>
+            <li class="contact-item"><ion-icon name="call-outline"></ion-icon>
+              <a href="tel:+919876543210" class="contact-link">+91 9876543210</a>
+            </li>
+            <li class="contact-item"><ion-icon name="mail-outline"></ion-icon>
+              <a href="mailto:deepika.g1025@gmail.com" class="contact-link">deepika.g1025@gmail.com</a
